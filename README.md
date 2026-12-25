@@ -8,11 +8,11 @@ Developed an end-to-end data science pipeline to analyse 1.2M+ rows of London sm
 - **Machine Learning:** Deployed an XGBoost Regressor achieving a 40% performance improvement over linear baselines.
 - **Anomaly Detection:** Engineered a dynamic 24-hour rolling mean/std threshold system to trigger actionable maintenance alerts.
 - **Time-Series Forecasting:** Utilised Facebook Prophet to model complex residential seasonality and 7-day future demand.
-- **Production Pipeline:** Wrapped preprocessing and modeling into a Scikit-Learn Pipeline for reproducible deployment.
+- **Production Pipeline:** Wrapped preprocessing and modelling into a Scikit-Learn Pipeline for reproducible deployment.
 
 ## 📈 Business Impact
 - Identified specific high-volatility households requiring revenue assurance audits.
-- Quantified the 2-hour "Weekend Shift" in peak demand, providing data for grid load optimization.
+- Quantified the 2-hour "Weekend Shift" in peak demand, providing data for grid load optimisation.
 
 ## 🐍 Environment
 - Python 3.11 (Conda)
